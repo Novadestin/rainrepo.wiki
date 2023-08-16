@@ -74,6 +74,17 @@ Welcome to the RainRepo FAQ. Below you will find many of the most basic and freq
 > The one and only thing you can do here is to simply leave space so the elements are not covered (ie. measure the skin to be high enough from the bottom of the screen to not cover the taskbar). Yes, that does somewhat "ruin" things for some design wise, but that's just how it is. Depending on what you're trying to accomplish, there might be ways to play around a bit, but just remember that the taskbar (and Windows) will always win. 
 
 
+### ‣ How do I find the file path for a Windows App?
+
+> Windows apps, both those that come preinstalled and those from the Microsoft store, are designed and run differently from standalone programs. Many, if not all, are run within a sandbox and so don't feature an accessible file path unless you tell Windows to create one via either of the following two methods: 
+
+> > 1. Paste `shell:::{4234d49b-0245-4df3-b780-3893943456e1}` into a folder's address bar and locate the app you want (for example, 'Calendar'). Right click on it and create a shortcut on your desktop. (Small but important note: this is what you paste on W10; the above sequence of letters/numbers might have changed for W11.) 
+
+> > 2. Open your start menu and find the app in the programs list. Click and drag it onto your desktop to create a shortcut. 
+
+> Now, unlike other shortcuts, you cannot see the full target of these shortcut files in their properties, but you don't need that information anyways. All you need to know is that these new shortcuts are [.lnk files](https://fileinfo.com/extension/lnk); from there, you can simply place the shortcuts somewhere to save and then use that file path in a skin (for example: `C:\Users\Username\Desktop\Calendar.lnk`).
+
+
 ### ‣ How do I change the font used in this skin?
 > There are two ways to change the font used in a skin and it all depends on if you want to install the font or not. The first method is very easy and straight forward: install the font and then change the [FontFace](https://docs.rainmeter.net/manual/meters/string/#FontFace) option in the skin (sometimes it's in the skin's ini and sometimes it's in a variables file somewhere). The second method is very similar to the first, however instead of installing the font, you simply place the font file (can only be .ttf or .otf) in the skin's @Resources\Fonts folder (or create one if not already present) and then continue as you would in the previous method. Once you've updated things, be sure to save and refresh!
 
