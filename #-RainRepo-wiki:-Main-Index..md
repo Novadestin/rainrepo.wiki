@@ -53,12 +53,12 @@ Alignment Tools:
 
 *As with anything you download from the internet, a certain amount of caution is advised when downloading and installing Rainmeter skins you get from anywhere other than rainmeter.net directly. But, also be aware that you will often get false positives with rainmeter skins.* 
 
-Only the sites below are recommended as other places simply collect and reupload the original works from these sources, usually without giving proper credit, abiding by the wishes of the original creator, providing updates, failing to follow licensing, tampering, theft, and/or multiple other issues. 
+Only the sites below are recommended. Other places simply collect and reupload the original works from these sources, usually without giving proper credit, abiding by the wishes of the original creator, providing updates, failing to follow licensing, tampering, theft, and/or multiple other issues. 
 
 * [DeviantArt](https://www.deviantart.com/search/deviations?q=rainmeter) - [Official dArt Group](http://rainmeter.deviantart.com/)
 * [Official Forums](http://rainmeter.net/forum/viewforum.php?f=27)
 * [Unofficial Discord](https://discord.gg/rainmeter)
-* Github as well, but most of those skins are also on dArt.
+* [GitHub](https://github.com/search?q=rainmeter&type=repositories) - [Official GutHub](https://github.com/rainmeter/rainmeter)
 
 ### Learning to code
 
